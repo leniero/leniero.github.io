@@ -204,6 +204,7 @@ header h1 a:hover {
 body:not(#index-page) .top-left {
     padding-right: 24px;
     box-sizing: border-box;
+    font-size: 20px;
 }
 
 .header-back {
