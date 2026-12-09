@@ -1,1 +1,24 @@
 .DS_Store
+
+# Unused local assets (excluded from GitHub Pages deploy)
+assets/faggotRevolutions6.gif
+assets/faggotRevolutions.gif
+assets/faggotRevolutions7d.gif
+assets/coverAdonisA.gif
+assets/coverAdonisB.gif
+assets/coverAdonisOld.gif
+assets/faggotRevolutions50.png
+assets/aitor8.png
+assets/faggotRevolutions_dev6_2.png
+assets/aitor9.png
+assets/aitor7.png
+assets/aitor5.png
+assets/aitor6.png
+assets/aitor10.png
+assets/936icfpng.png
+assets/alia4.jpg
+assets/alia2.jpg
+assets/coverQueerold.png
+assets/alia3.jpg
+assets/alia5.jpg
+assets/alia10.png
