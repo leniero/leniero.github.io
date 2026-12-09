@@ -204,7 +204,6 @@ header h1 a:hover {
 body:not(#index-page) .top-left {
     padding-right: 24px;
     box-sizing: border-box;
-    font-size: 20px;
 }
 
 .header-back {
@@ -352,7 +351,7 @@ footer {
     flex: 1; /* This makes it take up all available space in a flexbox layout*/
     width: 75%;  /* Limit the width to 60% */
     margin-bottom: 20px;
-    font-size: 23px;
+    font-size: 20px;
 
 }
 
@@ -431,7 +430,7 @@ margin-top: -30px; */
 
 #about {
    
-    font-size: 23px;  /* Set the font size of the paragraph text */
+    font-size: 20px;  /* Set the font size of the paragraph text */
     flex: 1;  /* This makes it take up all available space in a flexbox layout */
     width: 98%;  /* Limit the width to 60% */
     margin-top: 0;  /* Remove top margin */
@@ -459,7 +458,7 @@ margin-top: -30px; */
      text-align: top;
      color: black;  /* Make the text black */
      text-decoration: none;  /* Remove any underline */
-     font-size: 23px;  /* Set the font size */
+     font-size: 20px;  /* Set the font size */
  }
  
  #about a:hover {
@@ -497,7 +496,7 @@ margin-top: -30px; */
     margin-bottom: 0;
     text-align: left;
     padding: 0;
-    font-size: 23px;
+    font-size: 20px;
 }
 
 #contact p:first-child {
@@ -511,7 +510,7 @@ margin-top: -30px; */
     text-align: top;
     color: black;  /* Make the text black */
     text-decoration: none;  /* Remove any underline */
-    font-size: 23px;  /* Set the font size */
+    font-size: 20px;  /* Set the font size */
 }
 
 /* Fix the line-breaking on the email text */
@@ -538,7 +537,7 @@ margin-top: -30px; */
 
 
 .work-education-container h2 {
-    font-size: 23px;  /* Adjust this value as needed */
+    font-size: 20px;  /* Adjust this value as needed */
     line-height: 1.2; 
     margin-top:60px;
     display: flex;
@@ -550,16 +549,16 @@ margin-top: -30px; */
 
 
 #education p {
-    font-size: 23px;  /* Adjust this value as needed */
+    font-size: 20px;  /* Adjust this value as needed */
    /* line-height: 0.2; */
-   margin-bottom:-24px;
+   margin-bottom:-20px;
 }
 
 
 
 #work p {
-    font-size: 23px;  /* Adjust this value as needed */
-   margin-bottom:-24px;
+    font-size: 20px;  /* Adjust this value as needed */
+   margin-bottom:-20px;
 }
 
 
